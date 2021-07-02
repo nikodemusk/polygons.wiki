@@ -3,14 +3,14 @@ Welcome to the polygons wiki!
 This is a page for the Polygons project.
 
 {| class="wikitable" style="text-align:center;"
-|-
+|- style="font-size:24px; font-family:'Times New Roman', Times, serif !important;;"
 ! a
 ! b
 ! b
 ! c
 ! d
 |- style="text-align:left;"
-| colspan="5" style="text-align:center;" | Merged cells
+| colspan="5" style="text-align:center; background-color:#34ff34; color:#fe0000;" | Merged cells
 |}
 
 {| class="wikitable" 
