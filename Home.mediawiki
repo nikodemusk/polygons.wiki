@@ -1,0 +1,30 @@
+Welcome to the polygons wiki!
+
+This is a page for the Polygons project.
+
+{| class="wikitable" 
+|- style="text-align:center;"
+! a
+! b
+! b
+! c
+! d
+|-
+| 
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
+| 
+|-
+| 
+| 
+| 
+| 
+| 
+|}
