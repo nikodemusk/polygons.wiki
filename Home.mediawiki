@@ -2,6 +2,17 @@ Welcome to the polygons wiki!
 
 This is a page for the Polygons project.
 
+{| class="wikitable" style="text-align:center;"
+|-
+! a
+! b
+! b
+! c
+! d
+|- style="text-align:left;"
+| colspan="5" style="text-align:center;" | Merged cells
+|}
+
 {| class="wikitable" 
 |- style="text-align:center;"
 ! a
